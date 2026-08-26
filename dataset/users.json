@@ -1,0 +1,642 @@
+[
+  {
+    "id": {
+      "S": "2b845445-6868-4af1-9c09-7ee711b11bcb"
+    },
+    "name": {
+      "S": "Ana Santos"
+    },
+    "email": {
+      "S": "ana.santos@cloudlogic.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "25ff2fbd-d104-4470-b1bf-5ad1964c5ce7"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "a042046d-e932-42f9-b10c-a78dc338b29c"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "79b739bd-b6f0-4069-ba4a-882035e87070"
+    },
+    "name": {
+      "S": "Sofia Garcia"
+    },
+    "email": {
+      "S": "sofia.garcia@cloudlogic.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "212398a0-5cdd-4634-a24d-c56e056b3468"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "a7c01e63-2bbd-4d30-8782-212dd35c8a55"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "328cc123-43d8-4d7f-b49c-377260b26d82"
+    },
+    "name": {
+      "S": "Carla Santos"
+    },
+    "email": {
+      "S": "carla.santos@bdo.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "7740b1ee-7cca-4580-9108-4c3f1788e021"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4cef9fff-0ba9-4e0d-bed4-a33c6e0a9468"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "f158a883-9615-4925-8b00-00310b410941"
+    },
+    "name": {
+      "S": "Sofia Rivas"
+    },
+    "email": {
+      "S": "sofia.rivas@securemetrics.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "02143c4f-bfd5-46b0-9cda-31c1eb273336"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e6f97532-5890-47de-bfb3-58f2c84361b6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "6d6e03a1-5121-4f08-88c0-7a1c6eb368ee"
+    },
+    "name": {
+      "S": "Alejandra Morales"
+    },
+    "email": {
+      "S": "alejandra.morales@petron.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "07e841ee-468c-4c09-bcb7-9eafdbdf61e1"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "08c40e85-3ded-491c-99aa-134421b26097"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "1baabec4-8ee6-41c9-aec1-2ae873292db2"
+    },
+    "name": {
+      "S": "Maria Ortega"
+    },
+    "email": {
+      "S": "maria.ortega@dataworks.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "1cb4c9a7-35d2-4aa9-8c9f-6bbc76814823"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "541c7dce-b917-4180-9422-d30fc1e6c7f6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "name": {
+      "S": "Rafael Rodriguez"
+    },
+    "email": {
+      "S": "rafael.rodriguez@meralco.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "2f111fee-c706-4870-b6db-ef750c83dc6a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "41b94c9c-cfa1-4792-bc19-269318e2ac68"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e65f7dec-578f-4555-86ca-ea4ca2be1ca6"
+    },
+    "name": {
+      "S": "Ana Cruz"
+    },
+    "email": {
+      "S": "ana.cruz@converge.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "b7c8ed30-9c0f-4a5b-9efa-a685e20dc9ba"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e192b882-2dcb-4eb6-8795-6c75a5e8d01a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "35392003-2537-47e4-badb-e78df3351be8"
+    },
+    "name": {
+      "S": "Isabella Delgado"
+    },
+    "email": {
+      "S": "isabella.delgado@sanmiguel.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "76b10370-9362-4b33-9d2c-aded94631c8d"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "90b19218-9a51-4d2e-9a11-ae287c9e4e35"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "de904ce7-1e1f-48af-8e22-caf11ae92e2e"
+    },
+    "name": {
+      "S": "Alejandra Cruz"
+    },
+    "email": {
+      "S": "alejandra.cruz@converge.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "9a07e8fe-2546-40e8-ba46-93ec147b8c70"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "c2ca12e4-28bd-4b4a-8362-faa4c0705575"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fd297da3-383c-4ea5-a864-ddc49e0f70a9"
+    },
+    "name": {
+      "S": "Isabella Delgado"
+    },
+    "email": {
+      "S": "isabella.delgado@petron.com"
+    },
+    "role": {
+      "S": "Manager"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "b278955c-ee16-425c-b527-eb74c5e546a5"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "88a5ebe4-dc1e-4053-90b1-49d50b466895"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d2d9012c-0f78-4f84-ae94-18d28013497b"
+    },
+    "name": {
+      "S": "Juan Navarro"
+    },
+    "email": {
+      "S": "juan.navarro@petron.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "d8121997-abd8-4f79-9a57-38a823a875b7"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "86dda1aa-4364-4b7d-8470-83b0f5679fb9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "63ff44fd-c921-41b2-83e2-cc24d3e25dc5"
+    },
+    "name": {
+      "S": "Sofia Medina"
+    },
+    "email": {
+      "S": "sofia.medina@gcash.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "1c2eefc3-c590-421d-acbe-0a5ae6d70891"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "71fbaa44-6fce-4c9a-a236-636c3cf9ab2e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "357035b3-af29-474a-943f-38993075f7df"
+    },
+    "name": {
+      "S": "Antonio Navarro"
+    },
+    "email": {
+      "S": "antonio.navarro@infosysph.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "08749c99-6b62-4693-99e2-435f805d74b3"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "f9ef4d27-7fb8-450f-aa35-b3a483571cc0"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "name": {
+      "S": "Isabella Fernandez"
+    },
+    "email": {
+      "S": "isabella.fernandez@petron.com"
+    },
+    "role": {
+      "S": "Manager"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "f355afd3-9fa7-4b4c-8603-7749fbadad2e"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "82c8233c-9288-441a-ab6e-c96c555fd118"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "name": {
+      "S": "Carlos Delgado"
+    },
+    "email": {
+      "S": "carlos.delgado@techstartph.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "e1e73bf3-d413-45fd-9934-6598470300b2"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "6f0e3998-4786-4718-a50b-d2e7fc111062"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "9b509948-ac24-4990-a5ad-5e4300b22430"
+    },
+    "name": {
+      "S": "Rosa Castillo"
+    },
+    "email": {
+      "S": "rosa.castillo@converge.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "2135b279-1718-4753-bd17-830336a4900b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e4e804b6-5867-4ce1-9565-191e506f8aae"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8efa1315-b684-4eca-87cb-5f47ee95ef78"
+    },
+    "name": {
+      "S": "Rafael Medina"
+    },
+    "email": {
+      "S": "rafael.medina@dataworks.com"
+    },
+    "role": {
+      "S": "Operator"
+    },
+    "status": {
+      "S": "active"
+    },
+    "cognitoId": {
+      "S": "0dcc5c14-1895-4fc9-a72a-f852c2ee2d31"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "d606a8d9-bc1d-4722-bd06-5ee148c056ed"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "463f50fd-3fa7-498e-9f69-3b37326efea2"
+    },
+    "name": {
+      "S": "Juan Ortega"
+    },
+    "email": {
+      "S": "juan.ortega@airasia.com"
+    },
+    "role": {
+      "S": "Admin"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "5615d43c-a517-4c52-a5b5-219d12e83670"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "c1d2103a-5dca-4c6a-95f2-95dce6955780"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "00cfa0c5-c149-4a14-9d87-576295768a99"
+    },
+    "name": {
+      "S": "Carlos Lopez"
+    },
+    "email": {
+      "S": "carlos.lopez@securemetrics.com"
+    },
+    "role": {
+      "S": "Manager"
+    },
+    "status": {
+      "S": "inactive"
+    },
+    "cognitoId": {
+      "S": "6d84663e-3090-4753-95d2-ad306ec21c42"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "efe42cb1-727c-45f6-8c0c-cc64ab800815"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  }
+]

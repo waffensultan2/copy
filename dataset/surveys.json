@@ -1,0 +1,3202 @@
+[
+  {
+    "id": {
+      "S": "eab1787e-14ab-43c5-8dc7-9a7217514bb9"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"522fadff-e3be-47d8-9d79-81379922b639\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"19957b77-8600-4be2-ae06-58a0d85ba187\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"0fe36985-07eb-4fce-9a92-cc07f57db9af\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"ed5c9bb9-a51a-40de-98e0-a35e251d35af\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"22ab12b9-190a-40b1-950d-bdb6e15bb213\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "9b0e1d1d-62ac-4df1-9de1-659a6c2580dd"
+    },
+    "updatedBy": {
+      "S": "1e5c6344-78b6-4f03-ad01-042d7df9da48"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "25eb9b1d-0257-43c8-9bac-240beeb76309"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"27dbe8ea-cbb0-41f5-acdd-386deacf946e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"b6236af3-47dc-4db5-822f-85bb8371d838\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"4a69b25f-6d28-4bc6-9a4c-319b96e4734d\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"07917903-5958-46de-bd2d-2c2d1944dc10\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"8d5f424f-cd34-4f2f-bf13-ddaddd0c0c59\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "7ff536bc-c83c-4c4b-b6d5-f36b96a53c0f"
+    },
+    "updatedBy": {
+      "S": "7152becb-64c5-474f-835b-5d14c89d124a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ee542355-19ce-4ed4-9ecf-438ebf6ce711"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ae465663-c994-48e3-9b8f-6741a9f1bd17\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"efc2d428-1295-49ab-bdf8-dc1f6052f4df\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"738b47e2-93fd-426c-acff-60b72369c509\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"71a1de10-b7ed-4c49-bda6-096ce63e8f12\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"9c564136-33f7-4457-bcbf-4503e6b4ca11\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "da936309-e8a9-4dfc-b296-760216369d36"
+    },
+    "updatedBy": {
+      "S": "326962df-110d-455e-ad1f-93bef4a552be"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "1d153424-d77a-4370-b78d-079c3c178ee4"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"69f8b3ee-5ca8-4b90-a208-cce193e7ea28\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"5b591865-0cab-4406-a4bd-0d6500eaa266\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"fa26e4a4-c108-4266-a23c-0c03182cf7da\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"5fe850ab-6c82-431d-b9b6-4d5a7b24579e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"fa045ddf-c1ec-44d4-b517-89ed2c86933a\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "9028a619-c5d9-4e68-ba3c-4ba520c138fb"
+    },
+    "updatedBy": {
+      "S": "d7bbc91e-8f05-4da6-9694-f98a6c9f76b6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0b478a33-1b9c-4493-94d9-b81c8e609efc"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"eb74a7b2-0831-462a-9781-173e1b4a8b13\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"d23fcb64-4930-4a80-8b91-5fa4ead51543\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"3977c31f-a1b4-404e-84f7-350bd968dab1\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"eacf9f72-822f-4d92-bc25-1d0647815cb2\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"5077ae91-fce6-4c04-9aaf-d7bb46153f5d\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "fcb7a7a0-844b-4b03-a93c-8772b3b977c8"
+    },
+    "updatedBy": {
+      "S": "067b1994-cd1c-439c-8e29-db8eb554b2ea"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8e5fb02c-ebd6-4ee1-829c-66bed38343ae"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"e76dc653-c6af-433c-a718-9ab20dc6f87d\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"d96ee865-e42b-49fb-9246-93de30108e1d\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"d03002bb-b60b-4bed-b9bb-20ddd1e33537\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"6a3c2d63-3761-44b6-af58-de60ebac44cb\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"1099ed1f-7611-4c71-8ce5-04abe5a0ab2e\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "9a5764eb-3db4-4ac0-8bb7-1aa627d8df88"
+    },
+    "updatedBy": {
+      "S": "85ee1b5c-25a5-4943-bb0f-1dd645c98b27"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2910e0e1-b47a-45e1-87d5-6c97a7b7314e"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"96633283-a139-41a4-9ccd-c343f387705b\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"646bf61c-ccfa-4b30-ab77-0af07fbfd62f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"126c2c8a-3653-4fce-b3ef-506fff704877\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"484a5631-8753-48a1-8892-9c8ed58dbba2\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"607bec1b-7f8c-4af9-9ef5-561fb697452a\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "54048003-9ac7-420e-b396-68fe1a01b880"
+    },
+    "updatedBy": {
+      "S": "544cb6f8-b988-43dd-9113-547341124bea"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "80ade2a8-9180-43f0-9828-f945f7366b9c"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1317b995-bfdf-4880-9086-043682739689\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c00fa34d-1915-4dfb-8563-7d6610cdec26\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5be1c5f3-7b3e-4970-9dce-fd247ef19c25\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"a0229be4-5c8e-4fea-84d0-9a7cd05a35ee\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"76cb0136-6a63-42e9-9eb7-3bf3f401c3f8\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "0d9043af-8d27-4eed-a18a-19a30886705d"
+    },
+    "updatedBy": {
+      "S": "98050d03-fcc9-40e6-8b4d-4fc71324f871"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "81b96e49-65e2-4156-94fa-e85fa836a297"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"2c67f892-3ad3-47e9-acec-556f1cfbb424\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"99aa515a-94c7-4afa-8b2f-82c8e19b9b02\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"b69da813-a45f-4891-9f1d-1b6362c9f8f4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"f96c17e4-400e-408c-9669-f7aa66d4c16e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"7775101e-9ab7-4ef8-8467-ef25e61d986d\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "d254445f-6e7a-47fd-b753-a6776f1369a5"
+    },
+    "updatedBy": {
+      "S": "0627c434-fbd3-4f64-a22b-c2b224d56578"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "04aefd08-ec22-4b67-b581-6f4938a7f0cd"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ef6d3069-e698-4ad4-b3eb-e7540d1c964c\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"0a6897fc-1d96-4641-ba74-d987c37ca5e1\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"9f5a2a73-fd31-407c-a198-a90951d9c601\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"89204607-463f-4a07-b2fe-67cdfec11610\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"bb23f526-37a7-4058-8823-6dbdbddf8152\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1768348800"
+    },
+    "updatedAt": {
+      "N": "1768348800"
+    },
+    "createdBy": {
+      "S": "1c1c3f73-84ca-4a11-b356-4d2f9a9db7ed"
+    },
+    "updatedBy": {
+      "S": "6e3fb874-a0d1-4a11-b60a-af7c18e3527c"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "6c4f5b09-3702-4f55-bd50-099584767ced"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3df22bb8-0057-4296-91ef-d3f3dc8a82c7\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"20259f34-81e2-41f1-bfa6-4564d682db76\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"97bdc1ee-23c2-41e7-97a6-023a7ec8ebc2\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"0c7d3b6b-f731-41cf-bbe0-dda2e0b9cb1b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"a73ba9d2-5fc4-4ce4-b3fd-74d90134ed23\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "35347ee0-aeb2-4912-b650-1995d7b7a943"
+    },
+    "updatedBy": {
+      "S": "56179532-87c8-4b2c-b107-1bcdfdb77ae4"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "9a73e082-4af1-49b3-b9f0-d50494c632bc"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"7d44b48f-7a7e-43c2-8304-2e14c1364fff\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"2f2b58b8-e2b7-4877-a649-89a2a548617b\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"2c867160-626a-405e-884e-9a246e660e1d\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e3e72144-920f-4157-b40e-2592d1e5c672\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"e423b580-d04a-436f-81d9-3c9bcef6f67d\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "73be439b-632d-47a2-b6e2-fcff2b1269be"
+    },
+    "updatedBy": {
+      "S": "6a87efb7-5be3-4557-8c9c-fe1f55cc24c9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c12cd7ee-1e69-4369-8c3c-0ef01d50e587"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"4c4f552a-ac2f-4519-8308-130e46ba0f85\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"f4b17500-afc4-49d5-9979-8893d98988af\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"00d9217c-3f94-4594-a968-0b452b708e15\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"09639286-ce82-4336-86ce-1e782625b28d\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"7ce06c39-e3cb-4dec-9b69-d54af612b895\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "72a092b7-1fc4-42cd-ac4b-44a409273541"
+    },
+    "updatedBy": {
+      "S": "97273a16-9c28-4042-82ad-f27bf5e6a4a6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "3dfa95a2-a86c-4091-87e7-a77cce70408f"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"f5e67705-3200-420c-8721-78ae22bcc18d\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"cf842147-fda2-42ac-a4f6-b5782ecabdd9\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"98a15889-58e9-4ebb-9cde-5974bb370b84\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"90e65e14-791c-4807-a265-a8ac5988367f\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"4242a5c0-3a8e-41ed-ae7f-6f01eefe1674\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "ed8ff9d3-7467-48a4-836c-514a4d06cacd"
+    },
+    "updatedBy": {
+      "S": "b201f54e-9bb2-4ba9-ab1e-c87d4358ebca"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5b8cbb88-60eb-45fd-94e6-0461518f9ae3"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"68d32e64-24aa-435d-bc0f-027e1b2dd006\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"7783f2b9-0f5d-4e07-acc7-0d4b74e3f77e\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"2f78489d-a6f1-427b-ae09-c2df357b0ac5\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"0420e44e-b54c-41bd-8158-607e600339f1\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"68fed515-fca4-4fbb-9725-988043a9c68e\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "e037de41-3ee5-413a-bb24-dfa628d362ec"
+    },
+    "updatedBy": {
+      "S": "fda6c447-8ce7-4cfd-9d18-b48cd4469b03"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c5de74e8-aec4-4c69-a1a6-1c0baf1b85d2"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"5334ac51-3a99-47b9-80b0-5f3cd625341e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"6c6024bd-8396-4cf9-90f6-e39df5cd2693\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"95fd139c-9b17-4a62-b2ce-977f89b45cab\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"772fddad-0e0e-40f7-ab8e-201fb0622ffd\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"bc605bc4-519d-4e2d-9acb-92c7ef614605\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "67c2ce0a-8d4b-4755-aa42-12fcb89eb1ec"
+    },
+    "updatedBy": {
+      "S": "776bdcfd-0892-4c29-8c9e-a5e0d6c2009f"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "f383c2b4-24c4-41c4-bdf4-18198d48364a"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"4054594e-7d75-45fa-b1b4-94b5c64d5806\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"b64f408c-a748-4b8f-ba15-ec48ec80c87a\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"4c42fe80-c7fd-4cc9-be5a-4d22b1ef9e40\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"dca51829-eb2e-48df-b230-c38b5420e56b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"caae50fb-e62c-467d-b24f-5298e550d1b6\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "21be8b79-1f18-41af-8b82-a40b1c05ee91"
+    },
+    "updatedBy": {
+      "S": "a955fefe-b7e1-4f91-98f4-9594ce56b8aa"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "03b9d720-8aae-4f0c-b837-ac6b226f4865"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"40f170f2-5b60-4dfe-92ec-2762bb887d6a\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"3c6a53cf-f4f4-40a2-bac2-f53c38fffbef\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ef1d5834-ba5c-49cb-828b-7d08210ffe57\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"2940771a-456d-4b39-9d8f-882e46b4d49d\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"70c11873-8a93-490a-83fc-41938b0697c7\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "c728297c-2e5c-4152-ab7d-5fa8e6289c24"
+    },
+    "updatedBy": {
+      "S": "d503fa5a-804e-4994-a472-8aa83b2acce5"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "b6a536ac-9122-4357-a83d-8532556c57c0"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"93f95706-c3cb-4017-8b63-a5fca1918326\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"a6aa6578-99a2-4610-9575-90c3af7a8753\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"7bc23306-05a6-4687-bdfc-3c8644c3c7da\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"c39ae7fd-4651-46b8-8f0c-0b9659ae71d3\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"3e983710-9200-4549-9225-b913bb845253\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "4fc7a588-95c2-4adb-9dcd-369c8fb6c4f4"
+    },
+    "updatedBy": {
+      "S": "7d65056e-4fb8-4073-a45b-8a217d8ae08d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "082ece3e-6dc2-4153-b3f4-2f5582cc5c50"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"54f6488c-f459-442a-b1bc-ae67f441bc5b\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"f97de96c-4b26-4d7f-a113-d77b52436be3\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"58a108c4-b8c8-4b32-a963-c8e6a84106b3\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"dd11bd6c-ee5d-432a-a4db-5f58934300ea\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"65fa70ea-8cc5-469f-86cb-105966d1374f\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1770940800"
+    },
+    "updatedAt": {
+      "N": "1770940800"
+    },
+    "createdBy": {
+      "S": "d2715bde-eae9-4f05-848f-c9ba8dec3255"
+    },
+    "updatedBy": {
+      "S": "c7e2dc71-53fc-41f0-8e8d-6b8ee84c0f91"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ad873838-37a5-4233-b675-1a33dd4ace91"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d0efe825-b9ca-43f0-a3eb-04dfa4011308\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e437f13a-f3bd-4de2-8489-55fc0863f817\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"3c0745a9-3d1d-42b9-b891-c1633b396e2b\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"8b2aa7a0-904a-4531-8542-feb8ac85c98c\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6906afe9-4407-474a-a2fa-3fa4f858619a\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "09c12e18-ab3c-4853-b4d2-f74a7560e268"
+    },
+    "updatedBy": {
+      "S": "8e6c6988-0f4e-4256-9dbb-55d4ff21dfd7"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "a5a3d9a0-eae1-48eb-8822-e9d7fd9579e9"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"18d5e56c-69bd-4b4d-83fb-2293afe58b3e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"23ca6585-0e1e-4a80-b7fc-d87ce57d6e82\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ca643683-222a-4368-af69-423da2409eff\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"90448f0c-4249-46f6-82d9-31ca1d0e7335\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"80e9979d-6830-4458-a766-0e44915de458\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "f6a34f1b-069a-4edf-825b-98c61957d28b"
+    },
+    "updatedBy": {
+      "S": "15c9a3c9-7f73-4768-b8f5-db7909d7208f"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ea38312e-f152-4df1-99e2-aaf880bceb17"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"4d71546d-f8ba-4cba-859e-a58f45ba0bb2\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"fe98d86c-cdef-4324-bfb1-dfc91fd58d14\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"d8eb6fac-1ba9-4b03-949d-39d102790446\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"858e9318-257c-41a0-a9f5-cbccf4a69a44\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"aeb7f636-582c-48c0-8811-95280d32c991\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "d329b896-c9be-49c4-909a-65349e3308ac"
+    },
+    "updatedBy": {
+      "S": "9c0d8762-8058-4e88-b532-442d6fb727bb"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5c668a2d-c7c8-48e1-a63c-559d8cd536b1"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"9c72c0c9-e0f3-4510-bd0a-998de0b083db\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"7bb0ac89-93c1-467f-b62c-3f255c14b078\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"43bff989-8857-41a6-9099-7ef46fde508b\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"2dd3d935-52ec-4737-84f2-22e18fb87b40\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"3a439369-604d-4608-a6cc-d799a629f96d\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "680d674c-5201-422e-bc3b-26d075b4188b"
+    },
+    "updatedBy": {
+      "S": "2aef7b5f-73bc-4f92-991f-e824e68ca3c0"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "55e2be9d-0a96-424e-bb3a-b06960a753e6"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"e9b56369-4267-4fac-9e98-b815eabab718\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e90ba4a6-2faf-410a-9dc9-5c27074532aa\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"e272c335-28c6-4c19-836a-f0aea12937d0\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"8a8f7cea-a9ed-44c5-b8a4-43ffb9c74009\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6e2e2bff-c0c3-4e56-a0ad-1f3ff59f5944\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "8e98ec6e-2df1-4d51-8ce3-64263b18bbee"
+    },
+    "updatedBy": {
+      "S": "70dc0553-343a-46e5-804d-917ecc4a7875"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "1228cb87-bc83-47bc-a196-9f77e9f2d529"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"545da6d5-9ee9-468b-b506-057b6745ae71\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"b11dec55-b231-4cc5-9dd4-23eb85890b0f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5aa8f6d9-9052-47e9-b346-aef5ecfbccd2\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"393c2984-ec37-4cc9-8453-f64a488c7c7d\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"eabb1aa0-2265-4ebd-b767-784992a0ab10\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "856cdf80-b5aa-4146-ac0b-2b1a315f8463"
+    },
+    "updatedBy": {
+      "S": "f713783d-7f28-412b-93f6-6f57c900380f"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "f6ac7b90-993b-41d5-ae06-11ba6eb6d479"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"2343fff5-ffd3-42ce-8e0a-47c37cad8386\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"77835aa4-c2e5-4877-ba0e-da205873411d\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5672f86c-a85c-4743-831f-ccbf97e281b5\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"4d2d4725-fe6b-4645-ad04-108d40beab28\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"8f04c8ef-282f-4790-9a66-79bb632245c2\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "8cdb8a0c-748a-4d8f-9f9b-c5056b3bcb2b"
+    },
+    "updatedBy": {
+      "S": "be99dbd8-88f4-443d-bc36-38c179f1615e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4ab46d13-e5bf-4c6e-b26c-5f537b872348"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"2c6481bf-b7f8-40bb-85b1-bc903833a825\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"5be0e5d6-cdc7-4ae5-99a5-5a8e317f479e\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ac12f28e-14f4-4b53-8d94-8ac58fed6da2\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"5645d3fe-eb71-4222-9f6e-0bb52992081a\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"3a863c5e-1807-4949-8766-32a60b0614f2\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "a7c4f34a-b3d8-4f0f-a07b-937001795e10"
+    },
+    "updatedBy": {
+      "S": "19f4b679-264c-4079-a8aa-0a661007a1df"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fe369394-cf40-4ede-b78a-b56380b9aaf8"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d99c6a6a-ef04-4916-8519-0445714d1ba3\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"575d6ff8-3d9a-4576-a4f7-d7cc9314569c\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"9df3d367-b8e5-47c0-b34d-23b2cd65dec0\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"da17c386-615e-43ee-a10c-c881a113e573\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"b8330dd9-b44d-458e-ba0a-531f1ee94f2b\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "44fa3813-f2b7-4e59-aa8d-bc05775b6b8f"
+    },
+    "updatedBy": {
+      "S": "da60cca1-9d3c-4f01-bf93-dc5ab6ad00e7"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "f5db0f90-2af6-4b6a-827e-d26969941138"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"17d54d82-6a10-40c2-97cb-0cac2de2c26c\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c9828299-b077-44cd-a9cd-15def053c018\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"66fa6fe7-8308-4910-90aa-89a3e808dfe6\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"1efb2447-bbe6-4810-8773-07605e015185\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"49396923-94d7-430c-b731-3a92ebf36069\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1773532800"
+    },
+    "updatedAt": {
+      "N": "1773532800"
+    },
+    "createdBy": {
+      "S": "51c4b992-b473-44c2-bbdc-d3911ff43ebe"
+    },
+    "updatedBy": {
+      "S": "390dc412-90e9-4df0-b172-7915853e5ec5"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "cae7b8e9-5ccc-414c-b098-a101408887d4"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ea6af7c8-5601-4523-b64c-872c7cfef160\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"35b6a649-4965-46ad-af7a-67c6c20d0655\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"cd0ad796-0bf7-4988-ac60-876e11c380c7\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"71a936dd-8441-450f-a4a8-23c6da0d10c6\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"30a09ce8-b602-45fa-b2fd-65b790a95ed7\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "69cf0f54-f457-408b-84ef-69fb4b8159d6"
+    },
+    "updatedBy": {
+      "S": "4784be81-bee9-4507-92e5-3c9f27038b53"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d1ff7517-1de7-4632-a327-28b56a766f55"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3dacfc84-ffa0-40da-a401-8fca3544ba31\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"ffdfa085-98d8-4b6c-a308-932d1c4c9e8b\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"4a15d033-59e4-498f-a23b-d0b3ff8fbb8a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"90d80ebe-cf26-479c-ad3b-0bcd0cdf83ae\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d3a70417-f375-4065-974a-6a303c8acdd6\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "05b72e66-d5a8-40ec-9faa-d9584c25a96d"
+    },
+    "updatedBy": {
+      "S": "11b6b930-9ce0-482c-9893-333af53463f8"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "26e49cba-9f84-43e2-a13d-99c41243b19c"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1843e56f-973b-4200-8c13-a373cadc59e6\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"abe96d1f-8724-44fc-a1aa-b806e47c6026\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"2302d358-679b-484d-b833-0aab451c4aba\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"fd0c3563-0c92-43bc-904d-80ef749040e4\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"edcf4656-4995-4cc4-b526-1426be49e6dd\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "32116ec1-4a74-4c4f-893e-6dbed4ef07ee"
+    },
+    "updatedBy": {
+      "S": "ce2a319c-03ed-4942-8476-96f297c658ac"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "50da98ab-e14f-46d0-9659-bd2dbf4e50e1"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"880ed27a-c8df-4846-a9a2-e9a440f28be6\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"7475b706-5f39-45b8-bbdd-c2b6044fdda4\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"a08e584c-21b7-4763-9b34-2753c3dc2eba\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"8160dc03-301b-4dd9-a0a4-1dafd740cc09\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"c5e3cc42-f26d-404b-832d-ec0c0b7d1ab9\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "4e12e480-44f6-442f-9f27-4a4571f4ac1d"
+    },
+    "updatedBy": {
+      "S": "2227e3b5-6196-46bd-8b51-b56e9b36baed"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fa978b85-51e3-4f32-8603-558d03a08c99"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"7642cc0e-0e03-496d-b4c6-8501becf8a39\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"1a85d42e-6e1c-415b-a46f-da0ef94ecae5\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"956a74cb-9613-4f20-98c0-581037d1ba1e\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"3ccdd745-33fa-48cc-95e7-1a6a1ba1979b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"2e27dd79-8d80-48f5-a2c0-a041965726a2\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "bf2c28b1-3153-4e59-a63e-5e3469e32a73"
+    },
+    "updatedBy": {
+      "S": "524e673d-a8a3-4d17-b873-faeabc667618"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "24f051ea-1c79-4576-9c00-dee2283aa38e"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"cae634bc-7a5e-4f0f-976b-517c6692cda9\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"bf9157fa-7db7-4345-9b41-98b4642cce33\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"10ff2707-965b-4a77-9fa3-0700ae0e970a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"94c2bcdc-3738-4638-a43e-ee190ad7931b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"aff4ed91-5682-480e-a896-d9a8a0f52fc1\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "54338e7b-42ec-4c05-b958-a6c0690f0528"
+    },
+    "updatedBy": {
+      "S": "f7bdc9f6-c2ac-4172-a77f-81bb75076544"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "12881acc-3499-49c7-b45f-e5fa4733de2a"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d91cfc8a-0750-4f18-9b2b-0a437f63eea9\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c1ae3b9d-60f4-44f3-9c23-d9022d0d7b82\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"68dcc16a-d367-483a-be8f-fe7c5a4495ac\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"1e8fe0d8-52c5-40b2-afde-2bc3450756ff\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"9f4655ea-f982-42d4-90d3-c1146d26fd35\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "13db221b-2f46-41c4-8b59-d03bd4f99f7d"
+    },
+    "updatedBy": {
+      "S": "fb0bf046-f4e2-407a-b986-99a0e107ed32"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "63183f1d-bf7e-4f47-9ac8-ebeac446cb53"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1279dc96-2db7-4e5c-900a-91744e69d538\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"b2050427-62f3-4628-bddf-61bb0cf834ad\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"712b3807-d1f8-4ae2-8802-b307a1f9d746\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"f50d8fb2-65af-40ca-abe6-a22cabe8c78a\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"fbed1cfb-c2f8-4f09-85c0-19ffdda0bc1f\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "aaf2992c-772c-413f-a4f6-00c3ea02fe86"
+    },
+    "updatedBy": {
+      "S": "d7709842-dd02-4a6b-aca4-62a85b553206"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8f95e356-01b9-4ad6-a71b-7ab46d81cdd7"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"64d63dae-6a23-40aa-8976-eebfee4836e4\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"eb70d290-71e5-4684-9c7d-4be53f497d3c\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"9c2cb2f2-77a0-4019-91cc-6d6513195f6f\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"4f5346e4-c9c9-425b-bcf1-5e5c75474609\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d674282a-b566-4a94-8454-30924ba7a529\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "8aede1f2-588e-4e84-84ba-691fba4ec47c"
+    },
+    "updatedBy": {
+      "S": "f58cec02-bcd9-4cc0-88e5-7850dda683c9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d844216a-6a08-447e-8616-952c806b566c"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3ffa53eb-2531-4fbd-a634-6587e33b9673\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"9a8f5f8c-7bca-40d3-9745-e3609fdb1089\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"b67307e7-c94e-4a8e-9f28-5668e560cb38\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"23cab84d-69c1-49d2-8f51-1b986a3f1593\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"025c0f20-2161-4c0b-bbed-0969645b3070\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1776124800"
+    },
+    "updatedAt": {
+      "N": "1776124800"
+    },
+    "createdBy": {
+      "S": "f82e514a-a9c6-44d0-9513-0c097f775519"
+    },
+    "updatedBy": {
+      "S": "88df3f0c-227e-4562-8920-75106f6d9df6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8246ab46-8882-4155-af0d-02467d289aa5"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"725671b4-3562-46a4-a010-f0c0bde714de\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"cc772537-3707-4032-9269-d808a55dbe81\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"d8585e77-6c35-4b17-93fa-2ab16fbfcb7a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e6ef0985-b614-4a1b-8d68-a88a0b7009fa\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d5d35826-9795-403f-a274-277445a7d8ca\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "5ab7c595-e5c4-4f0b-835f-b7d72c8378b7"
+    },
+    "updatedBy": {
+      "S": "11c998ca-8619-426c-90c9-9304bff7717e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "cc987f7c-1cfe-4031-bc8f-035147bde76b"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"bf5bc71a-573b-474d-bc4b-697a604a6f2a\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"3438a103-bf0c-408f-b885-5f7fcb2161ab\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"b7ceafb4-d20f-430d-8610-1dc2ae5f1364\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"1772514d-8426-485a-aa5a-156c78ffbdd8\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"93c28754-15f4-45d3-b023-b744fca99348\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "d6861861-4aac-4e69-9d03-d82aa6794fcf"
+    },
+    "updatedBy": {
+      "S": "a8baf2c4-8695-4706-8e28-00abbb58511e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "a32cf1b4-b1cc-4147-9c33-4ce4c2b7dca2"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"502e848f-cf7e-4b86-bf3e-12885090f134\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"28bdbb22-3873-4de3-a490-abaa4b5aa9c5\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"89dbb166-66c6-43d7-b7d0-75373f861f25\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"ebf31c23-1320-463b-92c5-e5ed423b05c7\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"cbe8d783-8c5c-4852-9f70-f781987eb150\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "07c30a6b-52ae-4761-b872-1d333c18ab50"
+    },
+    "updatedBy": {
+      "S": "c8d65ef0-a3aa-4c5a-bcaf-62451d49a808"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "49cc40b3-2e97-4b4f-ba84-caf14e836998"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d0964cbe-b5ec-46d1-92f2-36cd476d0c3e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"bed27674-e3cc-4044-bd6c-793608b43ee6\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"829a5464-4f9c-4896-ba21-5066a7535ce3\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"003cfb6d-37cb-42b4-9f46-6158979fed49\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"5115d5df-e25d-4ec3-a255-b8fc16621d4c\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "d78fc9f2-5104-47b0-a53a-a6119a4e463c"
+    },
+    "updatedBy": {
+      "S": "dca8a82d-9966-457f-b736-ddb1bad317bc"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "579d211d-7039-4c58-9976-3e7be641b674"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1c2e7d7a-68eb-404b-badc-7fec342a569e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e3788492-371a-4d91-a921-673c0c4c6818\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"bf3cfbc1-b7cf-4444-855f-cd33797e3ca4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"a21ff2db-c842-4aee-b834-7a61df70f472\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"daa5309a-0136-48c4-838d-b09f79b7a81a\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "16d83e51-cf81-4a7e-a55b-43205a0619c8"
+    },
+    "updatedBy": {
+      "S": "c8cf9c4a-f757-4956-9377-7274966c1833"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "7f5294d4-197a-4d09-88cb-7ff178ff4028"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"6daf41a6-1fa9-42de-ac4f-defbc794d459\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e2cf4a98-a065-4f2c-89e4-e6e4838ee336\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"f3b45151-e3a9-4d0f-a5a9-96c0a8ab195c\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"7705e117-d649-4031-bbad-89862a054673\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"b41d0e9e-b519-463c-893e-013c9a077bbe\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "93b6d04c-1b44-4bad-8541-13018cb2a861"
+    },
+    "updatedBy": {
+      "S": "8c42b9d2-04e9-487b-81ed-60ce61bd2b8b"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "629bd351-2217-476b-9058-b2179be25ca8"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1e8045b3-246e-4aaf-96b1-89008cd5253b\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"feee040c-a0b1-4129-9f78-57088da4ea84\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"fbe1e6b4-d724-4753-a96f-89f632e89b8b\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"47660287-11dc-460f-97c2-c67298447221\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"ad5ed7fd-9c86-4c48-965f-c6c4db7e4d84\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "46bac2fe-6354-453c-affe-548b7c86a6c3"
+    },
+    "updatedBy": {
+      "S": "688334c8-d6df-4402-a076-45b65be0350c"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "674e44dd-524c-4fce-8509-ae1e0d64b58b"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"69e8b137-1b6a-421d-b04a-5f5b0f26730a\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"b735f7fe-fda6-451f-ad3e-10d85715898f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ca89e7fd-11a6-46d3-b4a3-4632c91176f4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"69e78871-c969-4f44-8469-ffaf5e5f7183\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"2d28ed09-7268-4d75-b862-d1d86d818223\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "a4627b5d-fac9-4972-800e-9c3f1ffadbf8"
+    },
+    "updatedBy": {
+      "S": "dbcba85a-abcd-42db-ac77-dead7833bfa3"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "992bb2c4-259d-4b46-91f9-a01fe57448bc"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1e551d4c-9499-4466-97f4-e9d5ccc30a09\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"32d9d9d5-41be-4063-a01c-585eb74127df\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"09147c76-10d8-4206-a5c4-6556d084d6be\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"f8a7ded8-4dda-4d81-88e6-052aeeca7217\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6b642474-ae70-46c4-86e0-5011b8a41390\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "5fa97a72-58a0-4065-9457-b6ef667e8449"
+    },
+    "updatedBy": {
+      "S": "aa3cf5d4-e8a9-4806-91f4-900c04a28bdf"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0b2d726c-273a-4d3a-8228-5316139233b9"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"a46f86ac-bdbb-4e9e-9b9f-750d56405f26\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"922d56ff-8697-41fe-89bb-980f74d61fc8\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"580cf1bd-2ad2-4801-bc78-dccba759e0a4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"183634a6-5b2f-4a7b-90e2-a20c6eacad05\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"07d1d451-e18f-4c2c-93ae-b580cb7c38dc\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1778716800"
+    },
+    "updatedAt": {
+      "N": "1778716800"
+    },
+    "createdBy": {
+      "S": "66367388-f247-4eee-a8b4-df57db3fcc23"
+    },
+    "updatedBy": {
+      "S": "f3e81e17-2a97-4105-80de-322b65ea15f5"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "eac75833-0011-4f88-9784-3749269c0b0f"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1a00f62f-3724-4586-9779-44c272635a81\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"53112e3a-c7ca-40ba-acc7-f7c66f530139\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"b1a27e8e-6ecf-49de-bb07-f5cf65503d85\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"ab79b6bd-27fd-4942-9d05-8d601f04881b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"50b07927-8b60-461c-bf52-87cea05265ed\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "e9bbd386-e38f-4038-80c1-afe1f97a1d2b"
+    },
+    "updatedBy": {
+      "S": "68c25ed8-3f79-4e35-9fe8-a45abe4f4390"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "23e8263d-4050-4f5a-9ede-2de3af2d9a75"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"c59f6b04-e7b5-4b72-a503-803a8ce81b3c\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"d9b23cda-5358-41a4-b798-4f42b2db2842\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"adbb62e6-11b2-4bbd-b0d3-0bb7bb6193dc\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"fa8fd30c-1511-4f5c-a264-7061644b3b84\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"2e12f0bf-91dc-4126-b17f-9bbe7e1d1194\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "d490c91a-6942-41c3-bc72-fd88703f0d46"
+    },
+    "updatedBy": {
+      "S": "a6187907-e386-4a24-ba75-6fc580541a81"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "be92d32b-dbc1-4dde-a8d8-6a399bbf4ef6"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"272b769f-dd42-4c70-9b89-697d9aa57051\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c06b1d7f-d824-4026-8a65-af5e6ea9d360\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"6ffd098b-11a5-44da-958f-9df158165180\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"9bab60ae-cf04-4830-ac8f-cb25f833c9c7\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"7a3f7082-ab71-4ad9-ad88-bec1f64f3147\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "0375a450-bc93-42ec-9e4c-d4c8834ff30f"
+    },
+    "updatedBy": {
+      "S": "830ee84a-c1e9-4337-a8a9-ee5c4067841c"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "a0ecf7dc-931f-4f5a-91ba-78a9c8b1ed10"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"bb5583cc-054c-47aa-9805-2e98115b1c35\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"05a46788-9951-471c-92a1-66a990d3efe4\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"6942b153-3fd8-4374-a2ad-637f5f3f4868\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"1a673cac-648a-4372-8ed6-4c5275ec148e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"ba4a3e44-cab8-4c43-934e-9d4168929354\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "e5a7baec-4a61-47fb-9bea-c62c964a34a4"
+    },
+    "updatedBy": {
+      "S": "f5dadfc5-e0b7-4e8c-8cd0-c34cb569d7fd"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "f3b358d5-629e-4b98-bc70-20b96c20b699"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"5e146618-68fe-4c92-b41d-4695f5f2c2e3\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"737025b2-f75c-4cad-8c40-34e0b3bb62dd\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"0ea897c3-0e73-4cf2-ac33-4425a59672e5\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"c1d86f54-ab49-45eb-815c-ca396402d6fb\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"95ed909e-3ac7-40cd-b148-e317eb7d59d5\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "e781376a-de76-4122-83f6-7bc0d8bb577b"
+    },
+    "updatedBy": {
+      "S": "eed41647-5934-4bbe-a064-4dacd0f464df"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "a1fe559f-3b1e-40e4-be18-2213ed304802"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ab3e6a05-6d25-4fb9-bb34-584568fdd647\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"6271ab53-be65-452f-9fbf-88ada4257ef4\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"7c066396-4078-4305-8743-e80bf9baa72e\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"3e6abfdd-4a7f-431b-bc72-2ca7de989d32\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"93dfb405-bafd-40a7-be62-22be6f1574e3\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "cf6f11d3-9b2f-460b-893b-978df7f39287"
+    },
+    "updatedBy": {
+      "S": "d3b72544-1f20-4921-b80d-0b95ca07a089"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ab13e8c4-f1a8-4661-bc5c-c9d8ae115ade"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3fe8221b-ca53-47e8-ab55-7ba6ce029e11\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"de1eda6d-5819-4f09-ba31-70064f9fda43\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"531ac7a7-72a3-4fa2-a79d-5d27ec78db2e\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"7e9301e9-3389-451f-a83e-9d672b4634d4\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"40cf1c4e-0339-4e91-bc81-0782b3809207\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "f92dbbc3-236e-443b-90b5-68d989ddf273"
+    },
+    "updatedBy": {
+      "S": "63173cd5-58d8-4e74-be9b-a3ff156b9ef2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5c6f3576-4b7c-4ce3-a5b7-7ad61e0dd489"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ccebe65e-4810-4875-8f0a-ed780e39f61f\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"9f35f911-f0f3-4371-8090-8fd214462df6\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"bed33992-cffa-48db-ab34-b0a16d0bf09a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"8946f704-1977-411d-8011-9fa35e9d0963\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"76bc1974-2c9e-49be-81e0-6d35b146a399\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "5149751e-7c6e-477f-826a-784bcd18bfd9"
+    },
+    "updatedBy": {
+      "S": "32cf11be-0dd2-45f0-9b0b-e63c1c9c3277"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "6eabc4e8-c6f3-43cf-92ba-d7d43e2dbbf0"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ed20bde8-bd0e-46eb-8f59-321fcccdd457\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"582d03bc-98b0-4dbf-a37f-a818a4c37f86\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"940978ed-f2c3-46c7-8043-7c9679674004\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"f6d7dfef-0447-4d84-80c8-6bb06aff1f49\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"86a69c76-316a-46bc-a13e-5d2757455f35\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "97d29ba0-edaa-4051-9de1-10b26e8a3789"
+    },
+    "updatedBy": {
+      "S": "8fd05115-87f7-45c4-a611-e40c760d22f3"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fb8011e0-881f-4d28-b598-8fc86eee3e5e"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"82be62e0-670b-4497-af1d-c918318292ac\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"30b55e01-d13c-44a4-a300-12df7552d33b\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"1377d244-e704-49b8-965e-8b11cd69465b\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"97612c5e-a51a-4c85-97ce-0c0685e7b354\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"12ecd7fe-4e26-4c72-819f-3820ada8e2aa\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1781308800"
+    },
+    "updatedAt": {
+      "N": "1781308800"
+    },
+    "createdBy": {
+      "S": "da4875a6-2e88-449e-9814-59b57b3450aa"
+    },
+    "updatedBy": {
+      "S": "627fc818-8a91-4b5c-afe9-6f76b96ed7b6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "860beab4-7e6e-4f42-b056-6a0576878969"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"f3098149-3dee-43ff-9a8f-3c3f113826a8\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"a3fb2616-b7c5-4d36-a052-f315f05cf3fe\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"cac16c09-aa8a-4d47-a3ec-f4227ac3616c\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"7481d088-ad57-4791-a8a9-5052acb9a81a\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"76cc4101-ed82-4562-a574-bc6ec6e1e524\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "3871af6a-c7bf-4eb0-9c0a-ea8e415c7fda"
+    },
+    "updatedBy": {
+      "S": "847e563c-9558-4fa5-86ee-04f38a9d37ed"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "782d5650-df6a-415c-b065-52595525dd04"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"6bdd8264-1dfb-4b67-a9c8-b654996fbd98\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"f7d8ce7b-4016-40cb-8c1b-7d38574093cc\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"8943959c-d457-4060-bf73-3634034ab948\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"0540031f-1f94-485b-83e1-37995b144de6\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"a66995a5-7665-453c-926d-7e520f598457\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "f708a243-5eab-4d66-9680-0c2ccde5e334"
+    },
+    "updatedBy": {
+      "S": "f25975dc-f759-48ca-bb8e-c87155799c50"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "846117ca-74d8-42ca-a168-b8b289f70bf5"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"72f0efa1-5025-45c4-8939-6e67ac442468\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"ae4d98d3-59d1-43d3-8f95-07db54b480c9\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"0d66b94e-15fe-4f56-baeb-0de37615790a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"664eadbc-2d37-44c7-8e83-ac0a59858ad5\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"28591fa4-a458-4671-b8cc-1dff4b8788c5\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "16963f76-a612-40ca-a104-0274d1bdf82b"
+    },
+    "updatedBy": {
+      "S": "2b79d0a3-8dad-43d4-99ca-a8c25b50f5c4"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "bda2cf7e-0fbf-48ea-8f9f-61d5b790edd6"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"49be00d0-9977-4b85-b21d-c249a7908a13\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"24d164d6-1d8d-4680-9bd9-1cf97869e3cf\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"62215e69-4bc0-416b-b6da-2207875a5f24\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"17deb5de-390e-471d-a640-448701ac944d\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6f34f1b4-4d7b-4a88-84d9-3976fbf195e3\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "e1d14b7f-d6c7-4b02-b56c-6356d7445b32"
+    },
+    "updatedBy": {
+      "S": "43b3d9fa-57c4-41c2-b14e-9e3f4bafd827"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "aad8aa42-341a-4db8-bf5a-c4dfa7f8a291"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"52226d3d-2044-49b3-a83f-e783ad1c2918\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"5546dafd-b1b4-4781-95b4-611c9f45bb83\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"785afb1d-d8ba-4a9a-8557-0a85a4fc487d\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"5b73e233-23ce-4e41-b835-7dd74594cdd5\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"f04f53fe-31cc-43f3-8d51-7c28bb711afe\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "e85b4a12-ff7b-4ffe-8bf2-559171da5d49"
+    },
+    "updatedBy": {
+      "S": "6a782706-0c64-435b-a60c-3098f8408ab9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "86dd53dc-6622-4b8d-a9b9-92bdceef4ae3"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"f37cd27c-75e2-4b5b-a921-f63007d93fd2\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"02783ebd-b9a7-4558-86d0-ee805a0e5f5f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"083caaae-5aea-469e-a7be-d4a7df6348c9\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"feea199f-ea43-4e1a-9979-559a67f0f92e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d7a57cc3-a31d-475f-a5d7-ffafce70e847\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "995684d3-ef85-4585-8146-b1edd0087b9f"
+    },
+    "updatedBy": {
+      "S": "98db2601-6d68-4a15-802f-424481f07e47"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "9765869e-ad1d-41a5-8f17-ee5fe8de131e"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ea776360-26f7-4a63-9f79-16c2524f2643\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"8166e14a-ae56-444f-a6fd-b6229b4cdd6b\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"a9dac10d-1f46-402c-9dfd-ee8f6213d2ed\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e9fcb0d3-503a-436d-bdad-49e93575b4cd\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"fae6d62d-ba8a-4682-8c8a-75b82ca258af\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "fd9c506f-01c6-462f-b1ee-8b0fec42f192"
+    },
+    "updatedBy": {
+      "S": "d56ae15d-cf55-4d4d-8ca4-01fd3c56638d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e9d668f0-946e-4ccb-aff5-f0ac01115b16"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d6b51f78-2700-42fa-87d4-edd2a242c8b7\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c9ae42ec-1b05-4d25-8339-97972ab914ea\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"c7924614-8418-43bf-8335-52933e7fce4a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"4c150f72-8403-411f-bb49-1081ac599736\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"5aed0c38-c8f4-4a35-a4e0-9d5e54ef9929\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "97de55ff-8d9d-4246-a00b-bdedeffb43d3"
+    },
+    "updatedBy": {
+      "S": "66c850cf-b9e3-41a8-9ab9-3a2598ce9227"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c977b95a-8c90-433c-9e5a-452b1987c3a5"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"609e41be-f76f-41dd-b58c-2a94d714dd94\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"93e65a36-0e71-4a3b-8e56-22152c2a76e9\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"1712a25a-d278-48bc-bed7-c24758493fac\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"a8bc4062-a6bf-41b5-9c2a-10b92c79eb01\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"71fd69d6-acf5-4be3-b534-a16da006667c\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "159754a2-854b-4ac0-93b1-ee68f2ccd956"
+    },
+    "updatedBy": {
+      "S": "2b945756-4722-4268-aaff-4c539a0a8968"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e47801f3-b42c-4181-b989-e14ab5e754d9"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"8b5a8eae-1929-4c74-bfa1-a4bfd093d002\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"bc296bcb-0b9d-442b-b4c4-9979b6d1e890\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"7e6bca95-4677-410e-b2e7-8ff671672a57\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"98cb2a54-fb75-4dc0-b534-31343b39086e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"80319b56-6427-42a8-9941-6227f10efda2\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1783900800"
+    },
+    "updatedAt": {
+      "N": "1783900800"
+    },
+    "createdBy": {
+      "S": "150c36a4-a1e4-4f3f-b72e-336de419babd"
+    },
+    "updatedBy": {
+      "S": "82824d4f-0ecf-425b-8457-dc15b32544ea"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e00670e1-8b42-4306-a9e0-b056bd1c75f8"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"aa7296e2-0529-4718-a206-9e4e5cbef8e0\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e248af84-3109-4fa7-a03a-8731531891b0\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"df1a2fca-bbd9-4306-80b0-c6e638056767\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"dd2ef9df-a4ee-41db-8a08-caa75b91b14b\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6da80e1d-41a0-44f6-b6c7-d3e2554e9a5d\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "b96b78c4-0048-43c7-9209-b08eb550d407"
+    },
+    "updatedBy": {
+      "S": "cc2af783-bd6d-4c29-b2c6-70c45366bbfb"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2dcfdea7-686e-4ad3-bfc7-6dd5d6188fa0"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"fe6253ba-65c2-4261-99b6-f74b20eafa43\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"c9e4ff96-f158-4650-9218-0c76c4d03eb8\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"340b866c-814b-4778-85a8-8b559ab8ba6e\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"d8fbc54b-916a-43f0-b132-30452e2ffa77\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6d28fef7-fa55-43d6-af6b-e5ef4ce62581\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "15b4deef-8c0c-436a-85b8-4177cfc76b6a"
+    },
+    "updatedBy": {
+      "S": "946a5f7c-91d7-4ac4-b625-52d6abb1933a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "47d5b6b5-a4c9-44fb-a8f3-f284bfe3cdab"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"ea3005d7-cc02-4464-83f4-99ef70e62ee9\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"53305ed1-4779-4a49-8e25-82fe17b9d07f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"65b241f9-c49c-4fff-b70c-e0332c95a0f4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"3e604527-ada7-4ca6-9398-960c51cd9b10\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"1883fa19-4616-40cc-adfc-f5c66bc37b9f\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "8c354333-7bff-4f17-a407-2dc177ae6260"
+    },
+    "updatedBy": {
+      "S": "660aec60-315a-4109-afb8-a9a5e18c0619"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "710f85a6-50c9-451e-8daf-ac2e0c4d240c"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"54d4b091-5352-4640-aa02-4913243e2ccb\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"622deb44-c8e4-4567-a4ac-af465f0a84c4\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"dbe2e1f8-21ba-4e66-8f73-1379361a08ba\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"97565c23-ed85-483d-951a-d205060543db\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"69daa379-c383-4bc2-967e-610e9fd254e1\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "db69a5a1-c273-4222-b7d7-98a244565d2f"
+    },
+    "updatedBy": {
+      "S": "233dfa27-c4dd-433f-a64d-49277621a065"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "3ff8acfd-9f56-4786-bb7f-93c7a11c0220"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"6561dead-82c4-4681-aa28-278c900c3ae4\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"222cd825-3ae8-404d-9444-b346ebe54fc2\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"f7d66a05-a96e-4f72-8659-1c0b42a14d87\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"c21cf778-9829-4042-adb2-0541ef57b504\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d4145980-81ce-4a35-ba2d-74c4e8bdaf3e\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "de8e4da0-6a26-4988-a8f2-65599f002d7b"
+    },
+    "updatedBy": {
+      "S": "1b59ca04-0f3e-4a1a-9ab7-66fd34458049"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "02ae451f-bbe1-4dd9-889e-d5eefd2438cd"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"c55d0a47-7435-435c-8208-545c1b79e897\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"465d83c6-20fd-4d26-8b27-ca896ee351b9\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ce24fb0b-fe92-4d59-907d-4a9f371b8393\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"d55ef830-d72a-4ac8-8b9e-0314706833de\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"92fce33d-b98e-42a9-be91-295f2a282ac0\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "af9a39f2-651e-4bb8-bb58-2d9938a86178"
+    },
+    "updatedBy": {
+      "S": "2db4b670-d6e7-4ebd-bce4-90300486ba76"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "76f204b3-0c42-42e8-9688-c1ddb3000d16"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"4ee35ed1-4e16-409d-bc24-15a2ff9deea2\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e3318657-6c26-4da1-a5f6-24bc0073a7aa\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"92494852-94f9-44bd-bbda-2c9e11b0c6f0\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"ba9bff74-e63e-4366-a375-8f4fd3ddb901\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"bb390b1f-bfe8-4d92-bae6-8943842e0c5f\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "a42c1d7f-73dd-4988-b2fc-74e337e7528e"
+    },
+    "updatedBy": {
+      "S": "6660a624-fe40-43d1-b767-f98cb824621b"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d852680a-5f26-46a2-8cbf-679dc45ef7f0"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"30669a42-df54-410a-91a2-d2f3eda1dcc6\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"4dd839fc-59f9-4511-9678-0329d686207c\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"c2514a83-02aa-4638-aeff-002d1c7dfdf0\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"853f0a3c-01fd-4988-b7b3-973e2ef8eb86\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"804c8caf-2013-43e2-be9f-7890f37ade17\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "7d9ced96-acb2-4a78-be7e-8d9a7f58b1a1"
+    },
+    "updatedBy": {
+      "S": "91854278-14f6-4963-b20c-a8ecc1685051"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "3282535e-c203-4c2e-be85-36e35e6c124a"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d41eb607-6568-49c9-8f92-12319d30d71d\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"28609518-5901-43fe-8de7-f08f91923cbf\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"a831e2b6-3469-4ade-8045-d5c425eac167\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"2faf22fc-6cdd-4b55-ab3c-0336d783bb63\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"a620146c-8822-4d21-9dbb-c07e77c94efb\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "cc9a5b52-c0b4-43e6-9776-c76032e15305"
+    },
+    "updatedBy": {
+      "S": "b600ed35-7370-41b4-8020-ba2a28705879"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d49f726e-b9d7-4d2d-9010-772e5487c5f9"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"d1d284b8-22c4-49b3-a709-8dc7e2d620dd\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"86a6f07f-4901-474a-87b2-ed8a0bb7c139\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"67799503-6c55-4423-8bcf-1232c7e85f6c\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"da1a5d95-f8b5-43c3-871e-410c47e7b3d5\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"52e86e83-0af1-4e24-9738-9775082fb6e1\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1786492800"
+    },
+    "updatedAt": {
+      "N": "1786492800"
+    },
+    "createdBy": {
+      "S": "5f5751d7-30a1-4dfc-8ce6-bf99097e08bb"
+    },
+    "updatedBy": {
+      "S": "b2df035f-5c93-4407-95fe-a4c31abc8a76"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "cc6bc26c-1886-4802-b979-5d4c777a3383"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"add4a4e7-2679-4a4f-9830-9712d4e6952e\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"43ca4fd3-16ea-4176-bbfd-45ffc9b9fab9\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"fbffe37e-0ef1-45cb-a1aa-e59117094aa5\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e2e60646-325f-4648-ac22-dc5f918d3941\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"86eddb6e-651c-4753-85bf-9b48e40e1ec2\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "2d009e5f-a149-42c1-846b-4d296b01da79"
+    },
+    "updatedBy": {
+      "S": "daa8189e-97b6-4c8c-9f49-b9568c391485"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "672ce20a-fde1-45e4-9f6e-df88d6559202"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"9f05965e-807b-4fea-b1d6-d893446b936c\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"ceeb406e-2e99-4e33-aacc-820761efaa39\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"0c31d407-75ef-44a7-a5ab-4df2c3110614\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"9ba6549e-86eb-4917-9d55-60cee5150a6a\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"541fb44a-b1fd-4153-b382-6461270e6aa6\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "e420e981-1607-456f-b910-28f05153ccfe"
+    },
+    "updatedBy": {
+      "S": "bba22413-53e4-453e-a20a-8f96d2728361"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "572f66f7-728a-4f1b-b189-b21f3b4e2264"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"2c07dc71-3713-4093-8c29-40f830128c89\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"1897df5d-110c-4278-9977-c0b8c8389a2d\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5de1ac75-c591-4795-921b-0b690f1a6285\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"83db2391-d200-40a3-85be-7e4ff99f22db\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"e8b1bf05-97f4-46bf-820d-cb849174e9a8\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "6d060500-7b00-41ce-87f1-99579779b4f2"
+    },
+    "updatedBy": {
+      "S": "11b4c026-12e9-4eca-be2b-7f4a6581f7d3"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fbdad41a-01d5-4d8e-8d88-8f1202defad5"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"929bd56f-1ae1-4cf3-b5b8-2b04ae0f1a91\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"36ad5658-8a07-4eaa-b4ab-81ea933f8eaa\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"044b16d4-d75c-42b9-9de3-b7299e754f3a\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"7d0517b4-20f1-4736-a87d-e238862867d9\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"c9b3747e-ce6b-43ff-b664-1acfc316c0b8\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "55d3df71-bb99-4cfa-8eb0-c40bbd4964aa"
+    },
+    "updatedBy": {
+      "S": "6a0578bc-e194-4393-9d32-b5685b06da04"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "10884a77-1a4b-4132-9b6b-4eb297321fb8"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"a803c579-ad24-4634-a854-f2775047ec61\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"e0b8ac83-93d3-4cd7-a5b8-2af0abcd1e67\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"e6dc480f-3f23-4f8e-a55e-27080b6978b4\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"afad3d50-0b84-44bc-83fe-2a82af8ba05c\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"6dde592d-dc0a-4fb3-8f52-a6b954f7e699\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "5c6e992b-afc5-4e68-b231-7776dcae2877"
+    },
+    "updatedBy": {
+      "S": "5b6ca619-e54e-42bc-a208-9c4473c8d58d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "3d3638db-e240-436e-81d1-9f99be746ef8"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"4d49cb03-8373-4b3f-bc32-562b2b614f39\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"1f8a9309-80ee-4b61-a289-a06243cb833b\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"74b9afca-d496-4187-af18-d1ea9ad59f77\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"18e8e745-a76b-40b6-8f47-c7be3b2e18fb\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"40403f10-53bd-4c0c-96be-446a84fa8c5a\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "cef9b1cf-5667-4d20-848c-e32097811c9a"
+    },
+    "updatedBy": {
+      "S": "9c4f0439-7923-4f22-a050-299d6bf6cf2b"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5c8c8bb9-4068-4ee2-99f2-5d40a39960cc"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"0ff4fc52-589e-4172-aa4e-b3640db757f6\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"f59b6853-1540-4834-a63c-43c32bfbd77a\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"bd734273-cb22-4e50-bcf0-cf38e02ea986\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e57ae378-7c92-406c-a4ec-b7d7694fd2b5\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"3881f931-b483-4c94-af49-b6d10a895017\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "6163d6db-0a30-4637-9a8e-a89ac6252eef"
+    },
+    "updatedBy": {
+      "S": "5567328e-2374-42cd-bc62-4b9a9761ffea"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5a33fb5b-53d7-47e8-ac13-fe7ca87a0196"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3d988f2a-ef54-4b4f-be26-c835a2f128aa\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"d2355bc3-3eb1-4561-9012-bdd1fa3b442e\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5c77f7e3-eea2-4e71-bbe9-2c19e5bcd800\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"2fffedc5-dfe0-49cb-a2af-176b087329c2\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"39e63271-6427-4fb9-8bd3-15dff383bcd0\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "44901bd0-b68d-49ee-a088-299a0ad11aaa"
+    },
+    "updatedBy": {
+      "S": "6be0910c-35ca-4187-8f09-d2f4e5a7defe"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "cc3ffe96-2d15-435c-b853-aac2398631e7"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"c45211e9-ccaa-4e7b-87f8-470b76e0b065\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"0afc356b-f0eb-4445-8ed2-00d308d72f25\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"40b3cf43-c8d8-463c-8964-2d5d6b782c5c\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"0606c775-65e7-49e1-b7e8-56eaaff224bf\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"94c04a41-cebb-4fbd-b320-f4c9563ce485\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "ac81d992-32e0-4e1d-bee5-015eea4f5b23"
+    },
+    "updatedBy": {
+      "S": "080eaf27-d76e-472a-8000-2092375a8887"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2ef034d0-63c0-4e3e-9e73-9ac4b598ab4e"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"3a180a56-f5ab-458b-afed-620f8fc244d3\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"40a94583-8797-4f48-b4b3-92cf507a7ffd\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"5b424ba7-6478-4969-a021-bc7df8caadfe\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"a8d09e84-ff9a-4188-8099-c7e198a87da1\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"59940c7c-b317-4f42-bc68-b3b29c281300\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1789084800"
+    },
+    "updatedAt": {
+      "N": "1789084800"
+    },
+    "createdBy": {
+      "S": "d1d54d10-c0b4-4acc-a0c7-099cc3bcf8cc"
+    },
+    "updatedBy": {
+      "S": "8c69589b-97d2-4cc6-83d6-5854fbb0a703"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2b5064bd-e989-43ac-b634-d36428786232"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"e73f5eae-affe-4a47-9869-8e72b0a47c4f\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"349042b7-f270-4c4a-9baa-e0538087a872\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"953a6cbb-42c4-42c1-aa45-9c092566c6d3\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"b7f6c8fd-4655-4d14-843d-3ba0f6dce690\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"490c3b88-25db-44e6-b89c-eff49d0277dc\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "14e58e57-cff6-4226-9f41-f7c46db59982"
+    },
+    "updatedBy": {
+      "S": "b4d5d18b-87bc-40d2-86d1-2b808e5f1465"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2f0a4308-d461-4a3d-9e29-95b3d85b6dec"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"1a47eb3e-42bd-4b57-a97a-dddcd7d7c1b4\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"d5c8462f-9ef5-47fd-b075-f0a282d3894f\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"407238b4-4907-4bb1-9232-de861e41b60f\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"fdbc9378-17ab-4497-b42d-b254f749e3bd\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"9e0af558-a15d-4f93-b804-7fe7fab98a13\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "180252ec-d15c-4ddd-909e-7a53660f2ff2"
+    },
+    "updatedBy": {
+      "S": "590a421f-9978-48db-8d05-b3c0c03958bc"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "de3ea4f7-4d37-4069-94f5-c30adb124d52"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"92a00541-ed9d-43fe-9ee1-12be80cf65b0\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"5f628f74-fd3b-4db0-b6f4-a6560bf4d2e0\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"639fae87-f727-48da-8784-dcc720def377\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"66bd3f7d-6059-4a41-bd06-65aea6e2d9a1\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"d804d249-ab12-48d7-9ccb-4c40dbeab143\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "c7279d86-fbb1-4b28-b33f-f4bb37abfa29"
+    },
+    "updatedBy": {
+      "S": "f662c068-3480-4fbe-b8aa-df6a7aa7c3b0"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0134e292-e69d-4660-86f3-c6f84c1c8ca2"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Experience Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"53eb240b-2c05-40c0-9e4c-1e05ee3634e6\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"0052e362-1869-44da-b68a-37a8ce3eadd4\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"e3f051e1-3aa9-4fa7-a3f8-c92d941fb79d\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"346480e6-d9e5-4599-9044-4c69ec03828f\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"01583bd9-9668-4b6a-842b-fde5770ede71\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "a80c91f4-f40b-4f57-93fb-3f0a48fd7413"
+    },
+    "updatedBy": {
+      "S": "bfa54fe0-812f-45e0-b15a-10c68cb59a2f"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d4bd3b04-456e-43c5-935d-ad022e7536fb"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Session Feedback"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"b291449a-4074-421f-a354-a83afa348b91\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"f26677b1-9e42-4b4b-b41d-904a31369363\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"ed5f0fdb-a5d5-447a-8fe8-f281cb687279\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"45979f25-b966-4013-b7b9-33adb6bb7288\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"ef6070a3-ddef-41c5-95e7-0d5fa1ff712f\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "d664220e-96a7-44cc-b7e9-b5a2abb993be"
+    },
+    "updatedBy": {
+      "S": "c6175bf4-68aa-46f5-9618-64b855eeb339"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0a5e578f-a852-4da0-8098-b7638098450d"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"a4811b98-9014-4ae6-972e-53d28c3d2ffd\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"067bd41e-e473-4aae-8e4f-5f9ba8b10987\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"72c3f396-2579-44fe-85c3-d1973988f239\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"e0a6497c-34ab-424e-a3a4-a2266cd6335e\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"920f8f66-1cf3-4afa-a527-f6d86ed497e7\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "d620dc9a-6dca-48a0-a0cd-2c698164bfad"
+    },
+    "updatedBy": {
+      "S": "7d64328b-104c-4b45-8095-01782cfad610"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "3de02263-a353-4c9a-9dd7-cdefc16554ee"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Attendee Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"b77b7bb0-ddaa-427d-af5c-e08829fbc920\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"1012f32d-abef-40d5-84ac-b808edb0b937\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"891824fe-0f2c-451d-8973-023827a518e1\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"56094bb8-606a-4987-b5ee-fcb1822a2661\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"8ba33d11-19af-4b13-ae76-0d83ed45c4e1\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "7f96b329-b5e7-468a-a1cd-d852ea846c78"
+    },
+    "updatedBy": {
+      "S": "8a845428-b9b0-4985-8474-bd72fe80c960"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d3fd3d7b-3e20-452a-b116-f3f04efd0fa0"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"8a5d7c2d-aae8-4205-940b-d4b291b195bd\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"9d2ec1b7-3dce-44ba-894c-951bd654df0e\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"3a84459d-bd7b-4c9d-9672-a36b6ab3f428\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"b3d5da34-1f93-4bea-9684-221e9022d7c3\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"aaf6d0dd-8797-4762-9457-bdaff0f8cd5e\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "77471a6a-cb29-4d82-b520-5220cb303c2f"
+    },
+    "updatedBy": {
+      "S": "78103856-dcf2-4d98-840d-a04578bdecb3"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "7f27e4a2-cf6f-4f55-8ae1-a2b94fcd3368"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Post-Event Survey"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"8f1b73fe-5dde-4809-a786-4c8fb85f3319\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"a5eb3b0a-7b0a-4cd9-803b-f6eb87a1f827\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"e83d04a7-0fa3-40f9-b82c-3b37b6ba09c5\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"4344dfe1-e399-47be-915b-86d567531e6f\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"8628fad3-b769-4df6-969b-0e17a6eb0ff1\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "32e93115-2d88-42ae-b261-831d145bc4a9"
+    },
+    "updatedBy": {
+      "S": "2a7c6bcf-3c58-4ccc-8db8-8c5e003a3af9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4e6cee1b-eaaa-407f-8a43-145a0f5d3be1"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "title": {
+      "S": "Event Feedback Form"
+    },
+    "questionsJson": {
+      "S": "[{\"id\": \"75c92ee7-9b1a-4b2d-b9ed-785ea6779cc2\", \"type\": \"rating\", \"label\": \"Overall, how valuable was today's session?\", \"required\": true, \"ratingMin\": 1, \"ratingMax\": 5}, {\"id\": \"11c24ef3-2999-4c87-b39e-861805937a12\", \"type\": \"text\", \"label\": \"What was the most relevant insight you have gained today?\", \"required\": true}, {\"id\": \"f9007ada-0723-4fed-a1eb-a1fee28ba42e\", \"type\": \"multiple-choice\", \"label\": \"If you have projects to deploy in the cloud, what are their timelines?\", \"required\": true, \"options\": [\"Already using Cloud Services\", \"Not Planning\", \"1-3 months\", \"3-6 months\", \"7-12 months\"]}, {\"id\": \"78898dff-7780-44bb-a1f3-308f16fdeebe\", \"type\": \"multiple-choice\", \"label\": \"Want to connect with one of our partners? Just let me know which one!\", \"required\": true, \"options\": [\"AWS-Amazon Web Services\", \"Snowflake\", \"UST Global\", \"Databricks\", \"dbt Labs\"]}, {\"id\": \"b615593d-53f3-4678-aaf5-2a0135768401\", \"type\": \"textarea\", \"label\": \"Do you have any comments or suggestions to help us improve future sessions?\", \"required\": false}]"
+    },
+    "isActive": {
+      "BOOL": true
+    },
+    "createdAt": {
+      "N": "1791676800"
+    },
+    "updatedAt": {
+      "N": "1791676800"
+    },
+    "createdBy": {
+      "S": "184426d8-76a3-4cc9-a520-38d0b07081b4"
+    },
+    "updatedBy": {
+      "S": "b212f6ea-568b-428c-b802-04ef754feb7f"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  }
+]

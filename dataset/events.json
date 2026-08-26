@@ -1,0 +1,352 @@
+[
+  {
+    "id": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "name": {
+      "S": "Tech Summit 2026"
+    },
+    "venue": {
+      "S": "Makati Convention Center"
+    },
+    "startDate": {
+      "S": "2026-01-15T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-01-16T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "302"
+    },
+    "status": {
+      "S": "planning"
+    },
+    "createdAt": {
+      "N": "1768435200"
+    },
+    "updatedAt": {
+      "N": "1768435200"
+    },
+    "createdBy": {
+      "S": "35392003-2537-47e4-badb-e78df3351be8"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "name": {
+      "S": "Data Engineering Masterclass"
+    },
+    "venue": {
+      "S": "Shangri-La"
+    },
+    "startDate": {
+      "S": "2026-02-14T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-02-16T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "235"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1771027200"
+    },
+    "updatedAt": {
+      "N": "1771027200"
+    },
+    "createdBy": {
+      "S": "fd297da3-383c-4ea5-a864-ddc49e0f70a9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "name": {
+      "S": "Cloud Innovation Conference"
+    },
+    "venue": {
+      "S": "Peninsula Manila"
+    },
+    "startDate": {
+      "S": "2026-03-16T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-03-17T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "482"
+    },
+    "status": {
+      "S": "planning"
+    },
+    "createdAt": {
+      "N": "1773619200"
+    },
+    "updatedAt": {
+      "N": "1773619200"
+    },
+    "createdBy": {
+      "S": "f158a883-9615-4925-8b00-00310b410941"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "name": {
+      "S": "Analytics & AI Workshop"
+    },
+    "venue": {
+      "S": "Pasay Convention Center"
+    },
+    "startDate": {
+      "S": "2026-04-15T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-04-17T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "285"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1776211200"
+    },
+    "updatedAt": {
+      "N": "1776211200"
+    },
+    "createdBy": {
+      "S": "de904ce7-1e1f-48af-8e22-caf11ae92e2e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "name": {
+      "S": "Digital Transformation Summit"
+    },
+    "venue": {
+      "S": "Makati Convention Center"
+    },
+    "startDate": {
+      "S": "2026-05-15T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-05-16T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "146"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1778803200"
+    },
+    "updatedAt": {
+      "N": "1778803200"
+    },
+    "createdBy": {
+      "S": "357035b3-af29-474a-943f-38993075f7df"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "name": {
+      "S": "Enterprise Solutions Forum"
+    },
+    "venue": {
+      "S": "Shangri-La"
+    },
+    "startDate": {
+      "S": "2026-06-14T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-06-15T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "421"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1781395200"
+    },
+    "updatedAt": {
+      "N": "1781395200"
+    },
+    "createdBy": {
+      "S": "1baabec4-8ee6-41c9-aec1-2ae873292db2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "name": {
+      "S": "Tech Leaders Conference"
+    },
+    "venue": {
+      "S": "Pasay Convention Center"
+    },
+    "startDate": {
+      "S": "2026-07-14T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-07-17T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "405"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1783987200"
+    },
+    "updatedAt": {
+      "N": "1783987200"
+    },
+    "createdBy": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "name": {
+      "S": "Cloud Architecture Summit"
+    },
+    "venue": {
+      "S": "Pasay Convention Center"
+    },
+    "startDate": {
+      "S": "2026-08-13T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-08-15T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "405"
+    },
+    "status": {
+      "S": "completed"
+    },
+    "createdAt": {
+      "N": "1786579200"
+    },
+    "updatedAt": {
+      "N": "1786579200"
+    },
+    "createdBy": {
+      "S": "2b845445-6868-4af1-9c09-7ee711b11bcb"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "name": {
+      "S": "Data Summit Philippines"
+    },
+    "venue": {
+      "S": "Peninsula Manila"
+    },
+    "startDate": {
+      "S": "2026-09-12T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-09-15T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "383"
+    },
+    "status": {
+      "S": "active"
+    },
+    "createdAt": {
+      "N": "1789171200"
+    },
+    "updatedAt": {
+      "N": "1789171200"
+    },
+    "createdBy": {
+      "S": "35392003-2537-47e4-badb-e78df3351be8"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "name": {
+      "S": "Innovation & Technology Expo"
+    },
+    "venue": {
+      "S": "SMX Mall of Asia"
+    },
+    "startDate": {
+      "S": "2026-10-12T00:00:00.000Z"
+    },
+    "endDate": {
+      "S": "2026-10-15T00:00:00.000Z"
+    },
+    "maxCapacity": {
+      "N": "449"
+    },
+    "status": {
+      "S": "planning"
+    },
+    "createdAt": {
+      "N": "1791763200"
+    },
+    "updatedAt": {
+      "N": "1791763200"
+    },
+    "createdBy": {
+      "S": "9b509948-ac24-4990-a5ad-5e4300b22430"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  }
+]

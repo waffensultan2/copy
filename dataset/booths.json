@@ -1,0 +1,1014 @@
+[
+  {
+    "id": {
+      "S": "84229e86-ecda-4d38-80fc-f161bf3cafd4"
+    },
+    "name": {
+      "S": "dbt Labs - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "9b509948-ac24-4990-a5ad-5e4300b22430"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ed1de86d-d84b-4bb6-98da-aaecbdb3dde8"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4c7b24f1-ec55-42b8-8527-3aabea3f0a34"
+    },
+    "name": {
+      "S": "UST Global - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "d2d9012c-0f78-4f84-ae94-18d28013497b"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "32b929bc-6a3a-4a84-9d2a-99d3bbcb0fea"
+    },
+    "name": {
+      "S": "Snowflake - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "a324f054-9b7c-48b1-973b-3e26147050cd"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "8efa1315-b684-4eca-87cb-5f47ee95ef78"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "82966d5a-106e-4574-a4ca-59bfca450855"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - AI & Machine Learning Booth"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "de904ce7-1e1f-48af-8e22-caf11ae92e2e"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "7936dc58-b8f4-43d2-8cfb-5262998a1c9b"
+    },
+    "name": {
+      "S": "UST Global - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "79b739bd-b6f0-4069-ba4a-882035e87070"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "37e77793-3b4a-41ba-9909-ff2616cec6f4"
+    },
+    "name": {
+      "S": "Snowflake - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "463f50fd-3fa7-498e-9f69-3b37326efea2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e2eea145-d35c-4979-8634-e3c6197c13f7"
+    },
+    "name": {
+      "S": "dbt Labs - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "328cc123-43d8-4d7f-b49c-377260b26d82"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "078b2fac-4469-4608-9f4f-ecd180957556"
+    },
+    "name": {
+      "S": "Databricks - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "c5400adb-0dc0-465d-9efb-86227423e29a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "9e035791-88bb-4595-b2df-95f90ca11c24"
+    },
+    "name": {
+      "S": "dbt Labs - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "1baabec4-8ee6-41c9-aec1-2ae873292db2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "6827ee30-3282-4082-84e9-bec42add344d"
+    },
+    "name": {
+      "S": "Snowflake - AI & Machine Learning Booth"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "9b509948-ac24-4990-a5ad-5e4300b22430"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "439aea41-5882-4623-b946-5fe37cbf59c3"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "357035b3-af29-474a-943f-38993075f7df"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e0bbc7c9-db6c-457a-9121-b90f45f06506"
+    },
+    "name": {
+      "S": "Databricks - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "b3fa45fd-3f94-493c-91c2-5713f88093f0"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "8efa1315-b684-4eca-87cb-5f47ee95ef78"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "1cfe0577-8e11-4034-94ef-3813c9b1b6c0"
+    },
+    "name": {
+      "S": "Snowflake - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "7bf86f99-3538-4776-b713-ed3f1b0f8703"
+    },
+    "name": {
+      "S": "UST Global - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e65f7dec-578f-4555-86ca-ea4ca2be1ca6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c10e8568-c341-4769-b03f-8a24d0777d8c"
+    },
+    "name": {
+      "S": "dbt Labs - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "328cc123-43d8-4d7f-b49c-377260b26d82"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "c452fbca-f566-4a52-9db4-2b10e8fddfc4"
+    },
+    "name": {
+      "S": "Databricks - AI & Machine Learning Booth"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "2b845445-6868-4af1-9c09-7ee711b11bcb"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "87821d7a-bbcc-43e2-b5f8-eec14cb22ded"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "9a093957-a8cd-4747-8046-e3bff6a5584b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "8efa1315-b684-4eca-87cb-5f47ee95ef78"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e9546cf7-f316-4850-84d8-2e11cc09e672"
+    },
+    "name": {
+      "S": "dbt Labs - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "79b739bd-b6f0-4069-ba4a-882035e87070"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "97b0b6ba-d953-41c6-b997-bb9ac3bd5a11"
+    },
+    "name": {
+      "S": "Snowflake - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "328cc123-43d8-4d7f-b49c-377260b26d82"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "79107ae6-6344-46f3-8fc8-59e6ba0ef951"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "fd297da3-383c-4ea5-a864-ddc49e0f70a9"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "aa9b199b-efa8-4f9f-a29e-fecd39029630"
+    },
+    "name": {
+      "S": "UST Global - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "5f1b3359-12c7-4088-93c3-873be7af08ee"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "9b509948-ac24-4990-a5ad-5e4300b22430"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0c9de05a-64fe-492b-b7b0-b2e01ddd6162"
+    },
+    "name": {
+      "S": "UST Global - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "463f50fd-3fa7-498e-9f69-3b37326efea2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4855d91f-bf75-46ba-b1e0-b89a9e8d456b"
+    },
+    "name": {
+      "S": "Databricks - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ec1fd480-a4c1-4270-af82-1815581c2ed8"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "182f2c91-0c62-45c2-942d-2fe3b0046eed"
+    },
+    "name": {
+      "S": "dbt Labs - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "affaf9a4-abdd-44a5-9678-4c3f4c839947"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "fd277a1c-52d2-4b89-a6e5-530a0bf5f940"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "0d9807fe-74cf-4c4b-b2e0-4e8419827972"
+    },
+    "name": {
+      "S": "Databricks - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "79b739bd-b6f0-4069-ba4a-882035e87070"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "b9dc4a27-d4de-4335-95eb-06a7545fa102"
+    },
+    "name": {
+      "S": "Snowflake - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "f158a883-9615-4925-8b00-00310b410941"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "2be0ba24-65ef-4273-b5e8-472cebda0d03"
+    },
+    "name": {
+      "S": "UST Global - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "8f28c0ae-1f8e-40a6-b001-0b794944a76a"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "63ff44fd-c921-41b2-83e2-cc24d3e25dc5"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "81248260-4090-433f-90fd-028280588d6e"
+    },
+    "name": {
+      "S": "UST Global - Infrastructure & DevOps Booth"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "ed6da4be-1046-4f95-9018-f5ff778db371"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "357035b3-af29-474a-943f-38993075f7df"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "e0c81f2e-6b0f-47bf-9cd4-85de829c21f7"
+    },
+    "name": {
+      "S": "Databricks - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "35392003-2537-47e4-badb-e78df3351be8"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "7ab2429a-2b2b-4378-a9e6-6a13ab6ca0bf"
+    },
+    "name": {
+      "S": "dbt Labs - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e65f7dec-578f-4555-86ca-ea4ca2be1ca6"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "a3086fe9-4d7d-4f25-9141-98cf89fa9632"
+    },
+    "name": {
+      "S": "Snowflake - Cloud Migration Booth"
+    },
+    "eventId": {
+      "S": "e7b1c795-d629-4ad5-b09c-1744e206e447"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "e5d7804d-5ebc-450b-a2fd-1d624ed7b46a"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "007d5ac6-b8c2-4a2f-a104-cacba81ad520"
+    },
+    "name": {
+      "S": "AWS-Amazon Web Services - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "1baabec4-8ee6-41c9-aec1-2ae873292db2"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "8863758e-1c1e-41fe-88c6-2524e0d05f0c"
+    },
+    "name": {
+      "S": "dbt Labs - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "728dcdce-f704-4fca-a76a-fc478b8527f2"
+    },
+    "name": {
+      "S": "UST Global - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4d1d1bc1-f397-4042-8094-fbcb2288be4d"
+    },
+    "name": {
+      "S": "Databricks - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "79b739bd-b6f0-4069-ba4a-882035e87070"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "02f56a87-4f4a-4009-84a4-1f846bfd26e5"
+    },
+    "name": {
+      "S": "Snowflake - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "00d26b1c-75fc-4073-8031-fa05f5674d6b"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "63ff44fd-c921-41b2-83e2-cc24d3e25dc5"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4c99b3a2-78a8-40fd-8819-25b21ec115fb"
+    },
+    "name": {
+      "S": "Databricks - Data Governance Booth"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "8efa1315-b684-4eca-87cb-5f47ee95ef78"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "94a49b1e-a2d4-490a-ae21-8a21d442a84d"
+    },
+    "name": {
+      "S": "UST Global - Solutions Architecture Booth"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "4624e13b-2207-4efe-a5d3-7945a88bf67d"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "4594675d-6b0f-4b6d-b306-85e8e9a64eb5"
+    },
+    "name": {
+      "S": "Snowflake - Data Analytics Booth"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  },
+  {
+    "id": {
+      "S": "d840ae03-3af3-4a7f-bf73-28e064763c90"
+    },
+    "name": {
+      "S": "dbt Labs - AI & Machine Learning Booth"
+    },
+    "eventId": {
+      "S": "708edc28-93ab-4926-8e16-98da84d0599f"
+    },
+    "createdAt": {
+      "N": "1786433854"
+    },
+    "updatedAt": {
+      "N": "1786433854"
+    },
+    "createdBy": {
+      "S": "28798dd6-b25d-4bf5-a0c6-536bad2b6f24"
+    },
+    "isDeleted": {
+      "BOOL": false
+    }
+  }
+]
